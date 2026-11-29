@@ -1,0 +1,1 @@
+{"train_sec": 1.3, "epochs_run": 75, "best_val_auprc": 0.556842526256171, "n_params": 69954, "gammas": []}
