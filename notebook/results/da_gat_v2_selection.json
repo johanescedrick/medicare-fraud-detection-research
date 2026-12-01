@@ -1,0 +1,9 @@
+{
+ "v2": "B7",
+ "rule": "highest mean validation AUPRC among B6 and B7",
+ "val_auprc_mean": {
+  "B6": 0.6773,
+  "B7": 0.6785
+ },
+ "time": "2026-12-01 11:52:27"
+}
